@@ -2,27 +2,24 @@ using UnityEngine;
 
 public class pipe_script : MonoBehaviour
 {
-    public float movespeed=5f;
-    private float deadzone=-40;
+    private float deadzone = -40f;
     public locigic_script logic;
+
     void Start()
     {
-        logic=GameObject.FindGameObjectWithTag("logic").GetComponent<locigic_script>();
-        movespeed = (logic.player_score > 5) ? 15f : 5f;
+        logic = GameObject.FindGameObjectWithTag("logic").GetComponent<locigic_script>();
     }
+
     void Update()
     {
-        if (logic.bird_state==false) movespeed=0;
-        transform.position=transform.position+(Vector3.left*movespeed)*Time.deltaTime;
+        if (!logic.bird_state) return;
+
+        // Every pipe moves by the exact same shared speed this frame
+        transform.position += Vector3.left * logic.current_pipe_speed * Time.deltaTime;
+
         if (transform.position.x < deadzone)
         {
             Destroy(gameObject);
-            Debug.Log("pipe destroyed past the Deadzone");
-        }
-        if (logic.player_score>5)
-        {
-            movespeed=15f;
-            Debug.Log(movespeed);
         }
     }
 }

@@ -554,9 +554,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   pipe: {fileID: 2100242364869188992, guid: f50b0e36e15b2114e96a08a764e4f622, type: 3}
-  Target_distance: 15
-  offset: 5
-  player_score: 0
+  Target_distance: 12
+  offset: 7
   logic: {fileID: 0}
 --- !u!4 &793243982
 Transform:
@@ -740,8 +739,8 @@ Transform:
   m_GameObject: {fileID: 1009707153}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -4.8, y: 0, z: 0}
-  m_LocalScale: {x: 0.6985, y: 0.7058, z: 0}
+  m_LocalPosition: {x: -5.1347, y: 0.443, z: 0}
+  m_LocalScale: {x: 0.5483923, y: 0.5354199, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -761,7 +760,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 3.9
+  m_GravityScale: 4
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -807,7 +806,7 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.06, y: -0.42}
+  m_Offset: {x: -0.08, y: -0.42}
   m_Radius: 2.28
 --- !u!114 &1009707158
 MonoBehaviour:
@@ -1106,8 +1105,11 @@ MonoBehaviour:
   player_score: 0
   score_text: {fileID: 140383901}
   gameover_screen: {fileID: 1326314421}
-  pipes: {fileID: 0}
   bird_state: 0
+  base_speed: 5
+  max_speed: 15
+  speed_increase_per_second: 0.15
+  current_pipe_speed: 5
 --- !u!4 &1543246932
 Transform:
   m_ObjectHideFlags: 0
