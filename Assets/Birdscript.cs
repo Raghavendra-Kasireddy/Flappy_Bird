@@ -23,7 +23,6 @@ public class Birdscript : MonoBehaviour
     }
     public void OnCollisionEnter2D(Collision2D collision)
     {
-        bird_state=false;
-        logic.game_over();
+        
     }
 }
